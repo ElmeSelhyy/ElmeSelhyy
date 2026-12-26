@@ -10,7 +10,7 @@ I'm a fresh graduate in Computer & Communication Engineering from Cairo Universi
 ## 💡 What I Work With
 - **Backend Development**: Java/Spring Boot, C#/ASP.NET, PostgreSQL
 - **Systems & Low-Level Programming**: C++, multithreading, performance optimization
-- **Problem Solving**: Algorithms, data structures, and competitive programming
+- **Problem Solving**: Algorithms, data structures
 
 ## 🌱 Currently Exploring
 - Advanced C++ concepts and systems-level programming
@@ -19,4 +19,4 @@ I'm a fresh graduate in Computer & Communication Engineering from Cairo Universi
 ## 📫 Let's Connect
 Feel free to reach out if you'd like to collaborate on a project or just connect!
 - **Email**: meselhym55@gmail.com
-- **LinkedIn**: [Mohamed Elmeselhy](#)
+- **LinkedIn**: [Mohamed Elmeselhy](https://www.linkedin.com/in/mohamed-elmeselhy-899768277/)
